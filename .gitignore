@@ -1,0 +1,10 @@
+*.vcd
+*_tb.v
+*.py
+*.wav
+*.png
+*.vpp
+*.vvp
+*.out
+*.txt
+*_tb.sv

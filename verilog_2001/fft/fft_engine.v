@@ -8,7 +8,7 @@ module fft_engine (
     output wire done, // high for one cycle when transform is complete
 
     output reg [15:0] fft_mag_out, // magnitude
-    output reg [5:0] fft_bin_idx, // frequency bin
+    output reg [$clog2(5):0] fft_bin_idx, // frequency bin
     output reg fft_valid
 );
 
